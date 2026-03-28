@@ -1,12 +1,14 @@
-name: Radhe SHyam
-  on:
-    push:
-      branches: [main]
-  jobs:
-    demo:
-      runs-on: ubuntu-latest
+name: Radhe Shyam Workflow
 
-      steps:
-        - name : Greeting from Radhe
-         run : echo "from Shyam"
-      
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Greeting from Radhe
+        run: echo "from Shyam"
